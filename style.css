@@ -11,11 +11,11 @@
       justify-content: center;
       align-items: center;
       height: 100vh;
-      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      background:#fff3cd;
     }
 
     .login-container {
-      background: #fff;
+      background:white;
       padding: 2rem;
       border-radius: 12px;
       box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
@@ -25,12 +25,12 @@
     .login-container h2 {
       text-align: center;
       margin-bottom: 1.5rem;
-      color: #333;
+      color: #221e1e;
     }
 
     .login-container label {
       font-size: 14px;
-      color: #444;
+      color: #131313;
       margin-bottom: 5px;
       display: block;
     }
@@ -39,22 +39,22 @@
       width: 100%;
       padding: 10px;
       margin-bottom: 1rem;
-      border: 1px solid #ccc;
+      border: 1px solid #cccccc87;
       border-radius: 8px;
       outline: none;
       transition: 0.3s;
     }
 
     .login-container input:focus {
-      border-color: #4facfe;
-      box-shadow: 0 0 5px #4facfe;
+      border-color: #4facfe7b;
+      box-shadow: 0 0 5px #5d7b95;
     }
 
     .login-container button {
       width: 100%;
       padding: 10px;
-      background: #4facfe;
-      color: #fff;
+      background:orange;
+      color: #dadbe2;
       border: none;
       border-radius: 8px;
       cursor: pointer;
@@ -63,7 +63,7 @@
     }
 
     .login-container button:hover {
-      background: #00c6ff;
+      background: rgb(227, 155, 21);
     }
 
     .login-container .extra-links {
@@ -73,7 +73,7 @@
     }
 
     .login-container .extra-links a {
-      color: #4facfe;
+      color: #cb85de;
       text-decoration: none;
     }
 
